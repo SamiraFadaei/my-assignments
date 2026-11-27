@@ -33,6 +33,10 @@ products = [
         "stock": 2,
         "target": 6
     }
+    ,{ "name": "abread",
+            "category": "Food",
+            "stock": 1,
+            "target": 3}
 ]
 
 
